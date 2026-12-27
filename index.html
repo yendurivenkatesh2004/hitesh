@@ -1,0 +1,26 @@
+<html>
+ <head>
+ <style> 
+.box 
+{ 
+width: 150px;
+height: 150px;
+background-color: orange; 
+} 
+</style> 
+</head>
+ <body>
+ <div class="box" onmouseover="hoverIn(this)" onmouseout="hoverOut(this)"> 
+</div> 
+<script>
+ function hoverIn(element)
+ { 
+element.style.backgroundColor = "red";
+ }
+ function hoverOut(element)
+ { 
+element.style.backgroundColor = "orange"; 
+} 
+</script>
+ </body> 
+</html>
